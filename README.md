@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<!-- ## 👩‍💻 About Me -->
+
+I'm Arlaine, a software engineering graduate from the Adventist University of Central Africa (AUCA), with practical experience in software development through industry and academic projects.
+
+I have experience in application design, development, testing, debugging, and maintenance, supported by a strong foundation in programming, web and mobile development, and relational databases.
+
+I'm a proactive problem solver who values adaptability, teamwork, and attention to detail. I'm passionate about building reliable software solutions, tackling real world challenges, and continuously expanding my technical expertise.
+
